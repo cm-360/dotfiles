@@ -67,9 +67,9 @@ in
     userNS = "host";
 
     network = [
+      "ldap:ip=${inputs.secrets.podman.networks.ldap.containers.nextcloud-server}"
       "nextcloud:ip=${inputs.secrets.podman.networks.nextcloud.containers.nextcloud-server}"
       "proxy:ip=${inputs.secrets.podman.networks.proxy.containers.nextcloud-server}"
-      # TODO: ldap
     ];
 
     volumes = [
@@ -98,16 +98,16 @@ in
       Unit = {
         Wants = [ "network-online.target" ]; # might be ignored
         Requires = [
+          "podman-ldap-network.service"
           "podman-nextcloud-network.service"
           "podman-nextcloud-db.service"
           "podman-proxy-network.service"
-          # "podman-ldap-network.service"
         ];
         After = [
+          "podman-ldap-network.service"
           "podman-nextcloud-network.service"
           "podman-nextcloud-db.service"
           "podman-proxy-network.service"
-          # "podman-ldap-network.service"
         ];
       };
     };
