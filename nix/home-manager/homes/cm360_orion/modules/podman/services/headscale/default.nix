@@ -9,6 +9,7 @@ let
 
   configYaml = pkgs.replaceVars ./config.yaml {
     domain = inputs.secrets.domain;
+    nginx_ip = inputs.secrets.podman.networks.proxy.containers.nginx;
   };
 in
 {
