@@ -11,6 +11,13 @@
 
         accelerationProfile = "none";
       }
+      {
+        name = "Logitech, Inc. USB Receiver";
+        vendorId = "046d";
+        productId = "c547";
+
+        accelerationProfile = "none";
+      }
     ];
 
     input.touchpads = [
