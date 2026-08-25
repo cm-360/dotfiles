@@ -10,6 +10,7 @@
     directories = [
       "/etc/NetworkManager/system-connections"
       "/var/db/sudo"
+      "/var/lib/bluetooth"
       "/var/lib/decky-loader"
       "/var/lib/nixos"
       "/var/lib/systemd/coredump"
