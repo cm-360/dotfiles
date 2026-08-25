@@ -7,7 +7,9 @@
     ../../modules/plasma
     ../../modules/spicetify.nix
 
+    ./modules/sops.nix
     ./modules/stardew-valley.nix
+    ./modules/syncthing.nix
   ];
 
   home.packages = with pkgs; [

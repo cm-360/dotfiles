@@ -11,6 +11,7 @@
     ./modules/input-devices.nix
     ./modules/sops.nix
     ./modules/stardew-valley.nix
+    ./modules/syncthing.nix
 
     ../../modules/comma.nix
     ../../modules/desktop.nix
@@ -117,7 +118,6 @@
   ];
 
   services.kdeconnect.enable = true;
-  services.syncthing.enable = true;
 
   # TODO: migrate to `systemd.user.tmpfiles.settings` eventually
   # https://github.com/nix-community/home-manager/pull/8092

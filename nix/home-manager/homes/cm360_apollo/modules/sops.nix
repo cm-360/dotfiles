@@ -32,6 +32,9 @@
         mode = "0644";
         path = "${config.home.homeDirectory}/.ssh/id_ed25519_sftp.pub";
       };
+
+      "syncthing/key.pem".mode = "0600";
+      "syncthing/cert.pem".mode = "0644";
     };
   };
 }
