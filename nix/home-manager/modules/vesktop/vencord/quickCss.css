@@ -12,6 +12,11 @@ ul[aria-label="Direct Messages"] {
   }
 }
 
+/* Hide banner notices */
+[class^="bar_"] + [class^="notice__"] {
+  display: none;
+}
+
 [class*="channelTextArea"] [class*="buttons"] {
   /***** Change icon sizes *****/
 
