@@ -8,7 +8,7 @@
     inputs.nix-vscode-extensions.overlays.default
   ];
 
-  programs.vscode = {
+  programs.vscodium = {
     enable = true;
     package = pkgs.vscodium;
 
