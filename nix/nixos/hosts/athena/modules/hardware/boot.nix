@@ -38,7 +38,6 @@
     };
 
     supportedFilesystems = [ "zfs" ];
-    zfs.extraPools = [ "pool0" ];
     zfs.forceImportRoot = false;
   };
 
