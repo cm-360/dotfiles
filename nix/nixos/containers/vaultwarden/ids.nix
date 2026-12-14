@@ -1,0 +1,3 @@
+{
+  vaultwarden = 2000;
+}

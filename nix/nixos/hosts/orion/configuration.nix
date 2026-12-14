@@ -12,6 +12,7 @@
     ../../modules/docker.nix
     ../../modules/libvirt.nix
 
+    ./modules/containers
     ./modules/hardware/boot.nix
     ./modules/hardware/filesystems.nix
     ./modules/sops.nix
