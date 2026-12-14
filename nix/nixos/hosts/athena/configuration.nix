@@ -8,6 +8,7 @@
     ../../modules/profiles/server.nix
     ../../modules/users/cm360.nix
 
+    ./modules/containers
     ./modules/hardware/boot.nix
     ./modules/hardware/filesystems.nix
     ./modules/hardware/impermanence.nix
