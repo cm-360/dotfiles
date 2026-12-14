@@ -18,6 +18,8 @@
       "hashed_passwords/root".neededForUsers = true;
       "hashed_passwords/cm360".neededForUsers = true;
 
+      "sftp/authorized_keys".mode = "0644";
+
       "wireguard/preshared-key".mode = "0600";
       "wireguard/private-key".mode = "0600";
       "wireguard/public-key".mode = "0644";

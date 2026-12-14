@@ -21,6 +21,15 @@
       "nix/signing-keys/${config.networking.hostName}-0-private".mode = "0600";
       "nix/signing-keys/${config.networking.hostName}-0-public".mode = "0644";
 
+      "ssh/id_ed25519" = {
+        mode = "0600";
+        path = "/root/.ssh/id_ed25519";
+      };
+      "ssh/id_ed25519.pub" = {
+        mode = "0644";
+        path = "/root/.ssh/id_ed25519.pub";
+      };
+
       "wireguard/preshared-key".mode = "0600";
       "wireguard/private-key".mode = "0600";
       "wireguard/public-key".mode = "0644";

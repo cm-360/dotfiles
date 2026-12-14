@@ -11,6 +11,7 @@
     ./modules/hardware/boot.nix
     ./modules/hardware/filesystems.nix
     ./modules/hardware/impermanence.nix
+    ./modules/ssh.nix
     ./modules/sops.nix
     ./modules/users.nix
     ./modules/wireguard.nix
