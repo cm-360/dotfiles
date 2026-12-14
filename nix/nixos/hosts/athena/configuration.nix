@@ -11,6 +11,7 @@
     ./modules/hardware/boot.nix
     ./modules/hardware/filesystems.nix
     ./modules/hardware/impermanence.nix
+    ./modules/podman
     ./modules/ssh.nix
     ./modules/sops.nix
     ./modules/users.nix
