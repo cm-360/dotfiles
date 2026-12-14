@@ -16,6 +16,7 @@
     ./modules/hardware/filesystems.nix
     ./modules/sops.nix
     ./modules/users.nix
+    ./modules/wireguard.nix
   ];
 
   nixpkgs.hostPlatform = "x86_64-linux";
