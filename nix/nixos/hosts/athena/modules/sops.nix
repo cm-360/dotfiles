@@ -18,6 +18,10 @@
       "hashed_passwords/root".neededForUsers = true;
       "hashed_passwords/cm360".neededForUsers = true;
 
+      "wireguard/preshared-key".mode = "0600";
+      "wireguard/private-key".mode = "0600";
+      "wireguard/public-key".mode = "0644";
+
       "zsh/pool0.key" = {
         format = "binary";
         sopsFile = "${inputs.secrets}/sops/hosts/${config.networking.hostName}/pool0.key";

@@ -20,6 +20,10 @@
 
       "nix/signing-keys/${config.networking.hostName}-0-private".mode = "0600";
       "nix/signing-keys/${config.networking.hostName}-0-public".mode = "0644";
+
+      "wireguard/preshared-key".mode = "0600";
+      "wireguard/private-key".mode = "0600";
+      "wireguard/public-key".mode = "0644";
     };
   };
 }
