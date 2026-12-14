@@ -9,6 +9,7 @@
     hideMounts = true;
     directories = [
       # "/etc/NetworkManager/system-connections"
+      "/nixos-containers"
       "/var/db/sudo"
       "/var/lib/nixos"
       "/var/lib/systemd/coredump"
