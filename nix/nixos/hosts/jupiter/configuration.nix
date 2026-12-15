@@ -42,7 +42,10 @@
   ];
 
   jovian = {
-    devices.steamdeck.enable = true;
+    devices.steamdeck = {
+      enable = true;
+      enableGyroDsuService = true;
+    };
 
     steam = {
       enable = true;
