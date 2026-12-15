@@ -14,6 +14,7 @@
     ../../modules/desktop-plasma6.nix
     ../../modules/steam.nix
 
+    ./modules/decky
     ./modules/hardware/boot.nix
     ./modules/hardware/filesystems.nix
     ./modules/hardware/impermanence.nix
