@@ -1,6 +1,7 @@
 { pkgs, ... }:
 {
   imports = [
+    ../../modules/comma.nix
     ../../modules/plasma
     ../../modules/spicetify.nix
 
@@ -30,6 +31,13 @@
     melonds
     mgba
     ryubing
+
+    # Command line utilities
+    eza
+    p7zip
+    ripgrep
+    tree
+    zoxide
   ];
 
   services.kdeconnect.enable = true;
