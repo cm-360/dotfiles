@@ -40,6 +40,22 @@
     zoxide
   ];
 
+  home.file = {
+    # https://www.reddit.com/r/SteamDeck/comments/wlvjha/comment/ijvrh4g/
+    gaming-return = {
+      target = "Desktop/Return.desktop";
+      text = ''
+        [Desktop Entry]
+        Name=Return to Gaming Mode
+        Exec=qdbus org.kde.Shutdown /Shutdown org.kde.Shutdown.logout
+        Icon=steamdeck-gaming-return
+        Terminal=false
+        Type=Application
+        StartupNotify=false
+      '';
+    };
+  };
+
   services.kdeconnect.enable = true;
 
   programs.home-manager.enable = true;
