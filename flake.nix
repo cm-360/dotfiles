@@ -72,6 +72,10 @@
       url = "github:Mic92/sops-nix";
       inputs.nixpkgs.follows = "nixos-unstable";
     };
+    steam-nix = {
+      url = "github:cm-360/steam-nix";
+      inputs.nixpkgs.follows = "nixos-unstable";
+    };
     spicetify-nix = {
       url = "github:Gerg-L/spicetify-nix";
       inputs.nixpkgs.follows = "nixos-unstable";

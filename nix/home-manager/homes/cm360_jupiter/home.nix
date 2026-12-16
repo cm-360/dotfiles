@@ -1,7 +1,4 @@
-{
-  pkgs,
-  ...
-}:
+{ pkgs, ... }:
 {
   imports = [
     ../../modules/plasma
@@ -9,14 +6,20 @@
 
     ./modules/sops.nix
     ./modules/stardew-valley.nix
+    ./modules/steam.nix
     ./modules/syncthing.nix
   ];
 
   home.packages = with pkgs; [
-    steamtinkerlaunch
-
     # Games
     craftland-launcher
+    (heroic.override {
+      extraPkgs =
+        ps: with ps; [
+          gamescope
+          gamemode
+        ];
+    })
     prismlauncher
 
     # Emulators
