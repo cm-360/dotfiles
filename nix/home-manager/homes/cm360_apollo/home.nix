@@ -38,6 +38,9 @@
     (import ../../../overlays/vesktop-discord-icon.nix)
   ];
 
+  # TODO: migrate firefox config path to "${config.xdg.configHome}/mozilla/firefox"
+  programs.firefox.configPath = ".mozilla/firefox";
+
   home.packages = with pkgs; [
     # GUI apps
     bitwarden-desktop
