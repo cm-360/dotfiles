@@ -55,6 +55,12 @@
   # https://github.com/ReimuNotMoe/ydotool
   # programs.ydotool.enable = true;
 
+  services.sunshine = {
+    enable = true;
+    capSysAdmin = true;
+    openFirewall = true;
+  };
+
   services.tailscale.enable = true;
 
   networking.firewall.allowedTCPPorts = [
