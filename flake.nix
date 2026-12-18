@@ -3,7 +3,7 @@
 
   inputs = {
     # Nixpkgs
-    nixos-stable.url = "github:NixOS/nixpkgs/nixos-25.11";
+    nixos-stable.url = "github:NixOS/nixpkgs/nixos-26.05";
     nixos-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
@@ -16,7 +16,7 @@
 
     # Home Manager
     home-manager-stable = {
-      url = "github:nix-community/home-manager/release-25.11";
+      url = "github:nix-community/home-manager/release-26.05";
       inputs.nixpkgs.follows = "nixos-stable";
     };
     home-manager-unstable = {
