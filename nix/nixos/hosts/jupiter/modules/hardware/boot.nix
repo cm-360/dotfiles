@@ -31,7 +31,6 @@
 
     plymouth.enable = true;
 
-    initrd.systemd.enable = true;
     initrd.systemd.mounts = [
       {
         what = "/dev/disk/by-partlabel/keys";
