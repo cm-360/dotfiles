@@ -41,11 +41,6 @@
 
   networking.firewall = {
     allowedTCPPorts = [
-      # HTTP(S)
-      80
-      443
-      8080
-      8443
       # Minecraft Java
       25565
     ];

@@ -35,4 +35,10 @@ in
       "X-mount.idmap=${idmapFor ids.nginx}"
     ];
   };
+
+  networking.firewall.allowedTCPPorts = [
+    # HTTP(S)
+    80
+    443
+  ];
 }
