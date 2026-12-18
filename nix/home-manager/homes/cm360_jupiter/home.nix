@@ -5,8 +5,8 @@
     ../../modules/plasma
     ../../modules/spicetify.nix
 
+    ./modules/games
     ./modules/sops.nix
-    ./modules/stardew-valley.nix
     ./modules/steam.nix
     ./modules/syncthing.nix
   ];
