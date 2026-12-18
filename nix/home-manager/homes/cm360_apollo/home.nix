@@ -54,7 +54,7 @@
     kdePackages.filelight
     kdePackages.kdenlive
     krita
-    libreoffice-qt6-fresh
+    libreoffice-qt6
     obsidian
     obs-studio
     picard
