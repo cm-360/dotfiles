@@ -134,7 +134,37 @@ in
         };
       in
       mkMinecraftService {
+        autostart = false;
         name = "skys-the-limit";
+        execStartPre = (applyConfigs configs);
+        execStart = "${pkgs.jdk21_headless}/bin/java ${jvmArgs} ${neoforgeArg} nogui";
+      }
+    )
+
+    (
+      let
+        jvmArgs = builtins.concatStringsSep " " [
+          "-Xmx16G"
+          "-XX:+UseZGC"
+          "-XX:+ZGenerational"
+        ];
+
+        neoforgeArg = "@libraries/net/neoforged/neoforge/21.1.267/unix_args.txt";
+
+        configs = {
+          "config/aether-common.toml" = {
+            Gameplay = {
+              "Use default Accessories' menu" = true;
+            };
+            "Data Pack" = {
+              "Add Temporary Freezing automatically" = true;
+              "Add Ruined Portals automatically" = true;
+            };
+          };
+        };
+      in
+      mkMinecraftService {
+        name = "evilcraft";
         execStartPre = (applyConfigs configs);
         execStart = "${pkgs.jdk21_headless}/bin/java ${jvmArgs} ${neoforgeArg} nogui";
       }
