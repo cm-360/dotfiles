@@ -14,6 +14,11 @@
 
     impermanence.url = "github:nix-community/impermanence";
 
+    microvm = {
+      url = "github:microvm-nix/microvm.nix";
+      inputs.nixpkgs.follows = "nixos-unstable";
+    };
+
     # Home Manager
     home-manager-stable = {
       url = "github:nix-community/home-manager/release-26.05";
