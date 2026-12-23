@@ -97,7 +97,7 @@
       flake = false;
     };
     secrets = {
-      url = "git+ssh://cm360@orion/home/cm360/secrets.git";
+      url = "git+ssh://cm360@cm360.xyz/home/cm360/secrets.git";
     };
   };
 
