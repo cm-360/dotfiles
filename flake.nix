@@ -6,20 +6,7 @@
     nixos-stable.url = "github:NixOS/nixpkgs/nixos-26.05";
     nixos-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
 
-    nixos-hardware.url = "github:NixOS/nixos-hardware/master";
-    nixos-raspberrypi = {
-      url = "github:nvmd/nixos-raspberrypi";
-      inputs.nixpkgs.follows = "nixos-unstable";
-    };
-
-    impermanence.url = "github:nix-community/impermanence";
-
-    microvm = {
-      url = "github:microvm-nix/microvm.nix";
-      inputs.nixpkgs.follows = "nixos-unstable";
-    };
-
-    # Home Manager
+    # Nix community
     home-manager-stable = {
       url = "github:nix-community/home-manager/release-26.05";
       inputs.nixpkgs.follows = "nixos-stable";
@@ -28,30 +15,10 @@
       url = "github:nix-community/home-manager/master";
       inputs.nixpkgs.follows = "nixos-unstable";
     };
-
-    # Miscellaneous
-    craftland = {
-      url = "github:cm-360/craftland-nix";
+    impermanence = {
+      url = "github:nix-community/impermanence";
       inputs.nixpkgs.follows = "nixos-unstable";
-    };
-    distro-grub-themes = {
-      url = "github:AdisonCavani/distro-grub-themes";
-      inputs.nixpkgs.follows = "nixos-unstable";
-      inputs.flake-utils.follows = "flake-utils";
-    };
-    flake-parts.url = "github:hercules-ci/flake-parts";
-    flake-utils.url = "github:numtide/flake-utils";
-    jovian-nixos = {
-      url = "github:Jovian-Experiments/Jovian-NixOS";
-      inputs.nixpkgs.follows = "nixos-unstable";
-    };
-    mpris-discord-rpc = {
-      url = "github:cm-360/mpris-discord-rpc?ref=feature/nix-package";
-      inputs.nixpkgs.follows = "nixos-unstable";
-    };
-    namecheap-certbot = {
-      url = "github:cm-360/namecheap-certbot";
-      inputs.nixpkgs.follows = "nixos-unstable";
+      inputs.home-manager.follows = "home-manager-unstable";
     };
     nix-index-database = {
       url = "github:nix-community/nix-index-database";
@@ -61,30 +28,11 @@
       url = "github:nix-community/nix-vscode-extensions";
       inputs.nixpkgs.follows = "nixos-unstable";
     };
+    nixpkgs-lib.url = "github:nix-community/nixpkgs.lib";
     plasma-manager = {
       url = "github:nix-community/plasma-manager/trunk";
       inputs.nixpkgs.follows = "nixos-unstable";
       inputs.home-manager.follows = "home-manager-unstable";
-    };
-    rycee-firefox-addons = {
-      url = "gitlab:rycee/nur-expressions?dir=pkgs/firefox-addons";
-      inputs.nixpkgs.follows = "nixos-unstable";
-    };
-    smapi-nix = {
-      url = "github:cm-360/smapi-nix";
-      inputs.nixpkgs.follows = "nixos-unstable";
-    };
-    sops-nix = {
-      url = "github:Mic92/sops-nix";
-      inputs.nixpkgs.follows = "nixos-unstable";
-    };
-    steam-nix = {
-      url = "github:cm-360/steam-nix";
-      inputs.nixpkgs.follows = "nixos-unstable";
-    };
-    spicetify-nix = {
-      url = "github:Gerg-L/spicetify-nix";
-      inputs.nixpkgs.follows = "nixos-unstable";
     };
     vscode-server = {
       url = "github:nix-community/nixos-vscode-server";
@@ -92,6 +40,29 @@
     };
 
     # Personal
+    craftland = {
+      url = "github:cm-360/craftland-nix";
+      inputs.nixpkgs.follows = "nixos-unstable";
+    };
+    mpris-discord-rpc = {
+      url = "github:cm-360/mpris-discord-rpc?ref=feature/nix-package";
+      inputs.nixpkgs.follows = "nixos-unstable";
+      inputs.flake-utils.follows = "flake-utils";
+    };
+    namecheap-certbot = {
+      url = "github:cm-360/namecheap-certbot";
+      inputs.nixpkgs.follows = "nixos-unstable";
+    };
+    smapi-nix = {
+      url = "github:cm-360/smapi-nix";
+      inputs.nixpkgs.follows = "nixos-unstable";
+    };
+    steam-nix = {
+      url = "github:cm-360/steam-nix";
+      inputs.nixpkgs.follows = "nixos-unstable";
+    };
+
+    # Private
     ca-certs = {
       url = "git+ssh://git@github.com/cm-360/ca-certs";
       flake = false;
@@ -99,6 +70,51 @@
     secrets = {
       url = "git+ssh://cm360@cm360.xyz/home/cm360/secrets.git";
     };
+
+    # Miscellaneous
+    distro-grub-themes = {
+      url = "github:AdisonCavani/distro-grub-themes";
+      inputs.nixpkgs.follows = "nixos-unstable";
+      inputs.flake-utils.follows = "flake-utils";
+    };
+    flake-parts = {
+      url = "github:hercules-ci/flake-parts";
+      inputs.nixpkgs-lib.follows = "nixpkgs-lib";
+    };
+    flake-utils = {
+      url = "github:numtide/flake-utils";
+      inputs.systems.follows = "systems";
+    };
+    jovian-nixos = {
+      url = "github:Jovian-Experiments/Jovian-NixOS";
+      inputs.nixpkgs.follows = "nixos-unstable";
+    };
+    microvm = {
+      url = "github:microvm-nix/microvm.nix";
+      inputs.nixpkgs.follows = "nixos-unstable";
+    };
+    nixos-hardware = {
+      url = "github:NixOS/nixos-hardware";
+      inputs.nixpkgs.follows = "nixos-unstable";
+    };
+    nixos-raspberrypi = {
+      url = "github:nvmd/nixos-raspberrypi";
+      inputs.nixpkgs.follows = "nixos-unstable";
+    };
+    rycee-firefox-addons = {
+      url = "gitlab:rycee/nur-expressions?dir=pkgs/firefox-addons";
+      inputs.nixpkgs.follows = "nixos-unstable";
+    };
+    sops-nix = {
+      url = "github:Mic92/sops-nix";
+      inputs.nixpkgs.follows = "nixos-unstable";
+    };
+    spicetify-nix = {
+      url = "github:Gerg-L/spicetify-nix";
+      inputs.nixpkgs.follows = "nixos-unstable";
+      inputs.systems.follows = "systems";
+    };
+    systems.url = "github:nix-systems/default";
   };
 
   outputs =
